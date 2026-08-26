@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08080b">
+
+  <!-- ── Primary SEO ── -->
+  <title>Publications — Giorgio Roffo, PhD | Computer Vision &amp; LLM Research</title>
+  <meta name="description" content="Research publications by Giorgio Roffo, PhD — Infinite Self-Attention (BMVC 2026), plus papers at ICCV, ECCV, IEEE T-PAMI, ACM Multimedia and MICCAI.">
+  <meta name="keywords" content="Giorgio Roffo publications, Infinite Self-Attention, InfSA, BMVC 2026, Infinite Feature Selection, ICCV, T-PAMI, MICCAI, ACM CHI, computer vision papers, LLM research">
+  <meta name="author" content="Giorgio Roffo">
+
+  <!-- Self-referential canonical on the giorgioroffo.github.io origin. -->
+  <link rel="canonical" href="https://giorgioroffo.github.io/publications.html">
+
+  <!-- Modern indexing directives: full snippets, large image previews. -->
+  <meta name="robots"    content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="bingbot"   content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+  <!-- ── Search-engine ownership verification ──────────────────────────────
+       PLACEHOLDERS ONLY — inert until replaced. Verification is normally
+       done once on the homepage; keep these in sync with index.html if a
+       console asks you to verify this URL too.
+  <meta name="google-site-verification" content="PASTE_GOOGLE_TOKEN_HERE">
+  <meta name="msvalidate.01"            content="PASTE_BING_TOKEN_HERE">
+  <meta name="yandex-verification"      content="PASTE_YANDEX_TOKEN_HERE">
+  <meta name="baidu-site-verification"  content="PASTE_BAIDU_TOKEN_HERE">
+  ─────────────────────────────────────────────────────────────────────── -->
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"           content="website">
+  <meta property="og:title"          content="Publications — Giorgio Roffo, PhD">
+  <meta property="og:description"    content="Research publications at BMVC, ICCV, ECCV, IEEE T-PAMI, ACM Multimedia, ACM TOG, ACM CHI, and MICCAI — self-attention, computer vision, feature selection, and LLMs.">
+  <meta property="og:url"            content="https://giorgioroffo.github.io/publications.html">
+  <meta property="og:site_name"      content="Giorgio Roffo, PhD">
+  <meta property="og:locale"         content="en_US">
+  <meta property="og:image"          content="https://giorgioroffo.github.io/assets/img/profile.jpg">
+  <meta property="og:image:secure_url" content="https://giorgioroffo.github.io/assets/img/profile.jpg">
+  <meta property="og:image:type"     content="image/jpeg">
+  <meta property="og:image:width"    content="775">
+  <meta property="og:image:height"   content="775">
+  <meta property="og:image:alt"      content="Portrait of Giorgio Roffo, PhD">
+
+  <!-- ── Twitter Card ──
+       "summary" (square): profile.jpg is 775x775, below the ~1200x630
+       landscape asset that summary_large_image requires. -->
+  <meta name="twitter:card"        content="summary">
+  <meta name="twitter:title"       content="Publications — Giorgio Roffo, PhD">
+  <meta name="twitter:description" content="Research publications at BMVC, ICCV, ECCV, IEEE T-PAMI, ACM Multimedia, ACM TOG, ACM CHI, and MICCAI.">
+  <meta name="twitter:image"       content="https://giorgioroffo.github.io/assets/img/profile.jpg">
+  <meta name="twitter:image:alt"   content="Portrait of Giorgio Roffo, PhD">
+
+  <!-- ── Structured data (schema.org) ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://giorgioroffo.github.io/#website",
+    "url": "https://giorgioroffo.github.io/",
+    "name": "Giorgio Roffo, PhD",
+    "alternateName": "Giorgio Roffo",
+    "inLanguage": "en",
+    "publisher": { "@id": "https://giorgioroffo.github.io/#person" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://giorgioroffo.github.io/#person",
+    "name": "Giorgio Roffo",
+    "honorificSuffix": "PhD",
+    "givenName": "Giorgio",
+    "familyName": "Roffo",
+    "jobTitle": "Head of Artificial Intelligence & Manager",
+    "url": "https://giorgioroffo.github.io/",
+    "image": "https://giorgioroffo.github.io/assets/img/profile.jpg",
+    "worksFor": { "@type": "Organization", "name": "Equixly" },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=cD2LFuUAAAAJ",
+      "https://orcid.org/0000-0003-4170-914X",
+      "https://www.linkedin.com/in/giorgio-roffo/",
+      "https://github.com/giorgioroffo",
+      "https://dblp.org/pid/152/3795.html",
+      "https://www.researchgate.net/profile/Giorgio-Roffo",
+      "https://huggingface.co/groffo"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://giorgioroffo.github.io/publications.html#breadcrumb",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://giorgioroffo.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Publications", "item": "https://giorgioroffo.github.io/publications.html" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://giorgioroffo.github.io/publications.html#webpage",
+    "name": "Publications — Giorgio Roffo, PhD",
+    "url": "https://giorgioroffo.github.io/publications.html",
+    "description": "Full list of research publications by Giorgio Roffo, PhD.",
+    "inLanguage": "en",
+    "isPartOf":   { "@id": "https://giorgioroffo.github.io/#website" },
+    "author":     { "@id": "https://giorgioroffo.github.io/#person" },
+    "about":      { "@id": "https://giorgioroffo.github.io/#person" },
+    "breadcrumb": { "@id": "https://giorgioroffo.github.io/publications.html#breadcrumb" },
+    "mainEntity": { "@id": "https://giorgioroffo.github.io/#infsa-bmvc2026" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://giorgioroffo.github.io/#infsa-bmvc2026",
+    "headline": "Self-Attention And Beyond the Infinite: Towards Linear Transformers with Infinite Self-Attention",
+    "name": "Self-Attention And Beyond the Infinite: Towards Linear Transformers with Infinite Self-Attention",
+    "author": [
+      { "@id": "https://giorgioroffo.github.io/#person" },
+      { "@type": "Person", "name": "Hazem Abdelkawy" },
+      { "@type": "Person", "name": "Nilli Lavie" },
+      { "@type": "Person", "name": "Luke Palmer" }
+    ],
+    "datePublished": "2026-11",
+    "creativeWorkStatus": "Accepted for publication",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Proceedings of the 37th British Machine Vision Conference (BMVC 2026)",
+      "alternateName": "BMVC 2026"
+    },
+    "publication": {
+      "@type": "PublicationEvent",
+      "name": "37th British Machine Vision Conference (BMVC 2026)",
+      "alternateName": "BMVC 2026",
+      "startDate": "2026-11",
+      "location": {
+        "@type": "Place",
+        "name": "Lancaster, United Kingdom",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lancaster",
+          "addressCountry": "GB"
+        }
+      }
+    },
+    "url": "https://arxiv.org/abs/2603.00175",
+    "sameAs": "https://arxiv.org/abs/2603.00175",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "2603.00175"
+    },
+    "mainEntityOfPage": "https://giorgioroffo.github.io/publications.html"
+  }
+  </script>
+
+  <!-- ── Fonts & icons ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+
+  <!-- Scroll-reveal elements start at opacity:0 and are un-hidden by JS.
+       Without JS (or for a crawler that does not run it) that content would
+       render invisible, so neutralize the hidden state in that case. -->
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+<div class="bg-decor" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<nav id="navbar" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-dot" aria-hidden="true"></span>Giorgio Roffo
+    </a>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#expertise">Expertise</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="publications.html" class="active">Publications</a></li>
+      <li><a href="index.html#recognition">Recognition</a></li>
+      <li><a href="index.html#network">Network</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:giorgio.roffo@gmail.com?subject=CV%20Request&body=Hi%20Giorgio%2C%20I%20would%20like%20to%20request%20a%20copy%20of%20your%20CV."
+       class="btn btn-primary btn-sm nav-cta-desktop">
+      <i class="fa-regular fa-envelope" aria-hidden="true"></i>Request CV
+    </a>
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+  </div>
+</nav>
+
+<main>
+<section class="section">
+  <div class="container">
+
+    <a href="index.html" class="back-link">
+      <i class="fas fa-arrow-left" aria-hidden="true"></i>Back to homepage
+    </a>
+
+    <div class="section-head">
+      <span class="eyebrow">Bibliography</span>
+      <h1 class="section-title">All <span class="grad-text">publications</span></h1>
+      <p class="section-lede">
+        50+ publications in computer vision, attention mechanisms, feature selection,
+        social signal processing, and medical AI &mdash; with 2,590+ citations.
+      </p>
+      <div class="section-links">
+        <a href="https://scholar.google.com/citations?user=cD2LFuUAAAAJ"
+           target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar
+        </a>
+        <a href="https://dblp.org/pid/152/3795.html" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-database" aria-hidden="true"></i>DBLP
+        </a>
+        <a href="https://orcid.org/0000-0003-4170-914X" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-orcid" aria-hidden="true"></i>ORCID
+        </a>
+        <a href="https://www.researchgate.net/profile/Giorgio-Roffo" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-researchgate" aria-hidden="true"></i>ResearchGate
+        </a>
+      </div>
+    </div>
+
+    <!-- ── 2026 ── -->
+    <h2 class="pub-year-heading">2026</h2>
+    <div class="pub-list">
+      <article class="pub-item is-featured">
+        <div>
+          <h3 class="pub-title">
+            Self-Attention And Beyond the Infinite: Towards Linear Transformers with
+            Infinite Self-Attention
+          </h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, H. Abdelkawy, N. Lavie, L. Palmer</p>
+          <p class="pub-venue">BMVC 2026 &mdash; British Machine Vision Conference, Lancaster, UK</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2603.00175" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
+          <a href="https://huggingface.co/groffo/infinite-self-attention" target="_blank" rel="noopener noreferrer" class="pub-link">Code</a>
+          <a href="https://huggingface.co/papers/2603.00175" target="_blank" rel="noopener noreferrer" class="pub-link">Paper page</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2025 ── -->
+    <h2 class="pub-year-heading">2025</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            A Temporal Convolutional Network-Based Approach and a Benchmark Dataset for
+            Colonoscopy Video Temporal Segmentation
+          </h3>
+          <p class="pub-authors">C. Biffi, <span class="me">G. Roffo</span>, P. Salvagnini, A. Cherubini</p>
+          <p class="pub-venue">Medical Image Analysis (Elsevier)</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2502.03430" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">A Survey of Large Language Models: Foundations and Future Directions</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span></p>
+          <p class="pub-venue">Preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://scholar.google.com/citations?user=cD2LFuUAAAAJ" target="_blank" rel="noopener noreferrer" class="pub-link">Scholar</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2024 ── -->
+    <h2 class="pub-year-heading">2024</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Feature Selection Gates with Gradient Routing for Endoscopic Image Computing</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, C. Biffi, P. Salvagnini, A. Cherubini</p>
+          <p class="pub-venue">MICCAI 2024 &mdash; Springer LNCS</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-031-72117-5_32" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+          <a href="https://github.com/cosmoimd/feature-selection-gates" target="_blank" rel="noopener noreferrer" class="pub-link">Code</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Hard-Attention Gates with Gradient Routing for Endoscopic Image Computing</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, C. Biffi, P. Salvagnini, A. Cherubini</p>
+          <p class="pub-venue">arXiv preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2407.04400" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Exploring Advanced Large Language Models with LLMsuite</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span></p>
+          <p class="pub-venue">arXiv preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2407.12036" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2020 ── -->
+    <h2 class="pub-year-heading">2020</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Infinite Feature Selection: A Graph-based Feature Filtering Approach</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi, U. Castellani, A. Vinciarelli, M. Cristani</p>
+          <p class="pub-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (T-PAMI)</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2006.08184" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+          <a href="https://github.com/giorgioroffo/Infinite-Feature-Selection" target="_blank" rel="noopener noreferrer" class="pub-link">Code</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2019 ── -->
+    <h2 class="pub-year-heading">2019</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            Automating the Administration and Analysis of Psychiatric Tests: The Case of
+            Attachment in School Age Children
+          </h3>
+          <p class="pub-authors">
+            <span class="me">G. Roffo</span>, D.-B. Vo, M. Tayarani, M. Rooksby, A. Sorrentino,
+            S. Di Folco, H. Minnis, S. A. Brewster, A. Vinciarelli
+          </p>
+          <p class="pub-venue">ACM CHI 2019 &mdash; Oral</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://dl.acm.org/doi/abs/10.1145/3290605.3300825" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Type Like a Man! Inferring Gender from Keystroke Dynamics in Live-Chats</h3>
+          <p class="pub-authors">A. A. N. Buker, <span class="me">G. Roffo</span>, A. Vinciarelli, E. Cambria</p>
+          <p class="pub-venue">IEEE Intelligent Systems</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/8966639" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2018 ── -->
+    <h2 class="pub-year-heading">2018</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Discrete Time Evolution Process Descriptor for Shape Analysis and Matching</h3>
+          <p class="pub-authors">S. Melzi, M. Ovsjanikov, <span class="me">G. Roffo</span>, M. Cristani, U. Castellani</p>
+          <p class="pub-venue">ACM Transactions on Graphics (TOG)</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://dl.acm.org/doi/10.1145/3144454" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            Depression Speaks: Automatic Discrimination between Depressed and Non-Depressed
+            Speakers Based on Nonverbal Speech Features
+          </h3>
+          <p class="pub-authors">
+            F. Scibelli, <span class="me">G. Roffo</span>, M. Tayarani, L. Bartoli, G. De Mattia,
+            A. Esposito, A. Vinciarelli
+          </p>
+          <p class="pub-venue">IEEE ICASSP 2018</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/8461858" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2017 ── -->
+    <h2 class="pub-year-heading">2017</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Infinite Latent Feature Selection: A Probabilistic Latent Graph-Based Ranking Approach</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi, U. Castellani, A. Vinciarelli</p>
+          <p class="pub-venue">ICCV 2017 &mdash; IEEE International Conference on Computer Vision</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://openaccess.thecvf.com/content_iccv_2017/html/Roffo_Infinite_Latent_Feature_ICCV_2017_paper.html" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            Ranking to Learn and Learning to Rank: On the Role of Ranking in Pattern
+            Recognition Applications
+          </h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span></p>
+          <p class="pub-venue">PhD thesis &mdash; University of Verona</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/1706.05933" target="_blank" rel="noopener noreferrer" class="pub-link">Thesis</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Evaluating Robot Facial Expressions</h3>
+          <p class="pub-authors">
+            R. Aylett, F. Broz, A. Ghosh, P. E. McKenna, G. Rajendran, M. E. Foster,
+            <span class="me">G. Roffo</span>, A. Vinciarelli
+          </p>
+          <p class="pub-venue">ACM ICMI 2017</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://dl.acm.org/doi/abs/10.1145/3136755.3143032" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Ranking to Learn: Feature Ranking and Selection via Eigenvector Centrality</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi</p>
+          <p class="pub-venue">arXiv preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/1704.05409" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2016 ── -->
+    <h2 class="pub-year-heading">2016</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">The Visual Object Tracking VOT2016 Challenge Results</h3>
+          <p class="pub-authors">
+            M. Kristan, A. Leonardis, J. Matas, M. Felsberg, R. Pflugfelder, L. C. Zajc,
+            T. Vojir, G. Hager, A. Lukezic, G. Fernandez, et al., including
+            <span class="me">G. Roffo</span>
+          </p>
+          <p class="pub-venue">ECCV 2016 Workshops</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-319-48881-3_54" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Ranking to Learn: Feature Ranking and Selection via Eigenvector Centrality</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi</p>
+          <p class="pub-venue">ECML-PKDD 2016</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-319-61461-8_2" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            Infinite Feature Selection on Shore-Based Biomarkers Reveals Connectivity
+            Modulation after Stroke
+          </h3>
+          <p class="pub-authors">S. Obertino, <span class="me">G. Roffo</span>, C. Granziera, G. Menegaz</p>
+          <p class="pub-venue">PRNI 2016</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/7552347" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Personality in Computational Advertising: A Benchmark</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, A. Vinciarelli</p>
+          <p class="pub-venue">ACM RecSys 2016</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://ceur-ws.org/Vol-1680/paper3.pdf" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Feature Selection Library (MATLAB Toolbox)</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span></p>
+          <p class="pub-venue">arXiv preprint &mdash; 23,600+ downloads on MATLAB File Exchange</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/1607.01327" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+          <a href="https://www.mathworks.com/matlabcentral/fileexchange/56937-feature-selection-library" target="_blank" rel="noopener noreferrer" class="pub-link">File Exchange</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Towards Personality-Aware Recommendation</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span></p>
+          <p class="pub-venue">arXiv preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/1607.05088" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Object Tracking via Dynamic Feature Selection Processes</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi</p>
+          <p class="pub-venue">arXiv preprint</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/1609.01958" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2015 ── -->
+    <h2 class="pub-year-heading">2015</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Infinite Feature Selection</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, S. Melzi, M. Cristani</p>
+          <p class="pub-venue">ICCV 2015 &mdash; IEEE International Conference on Computer Vision</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://openaccess.thecvf.com/content_iccv_2015/html/Roffo_Infinite_Feature_Selection_ICCV_2015_paper.html" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+          <a href="https://github.com/giorgioroffo/Infinite-Feature-Selection" target="_blank" rel="noopener noreferrer" class="pub-link">Code</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2014 ── -->
+    <h2 class="pub-year-heading">2014</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Just the Way You Chat: Linking Personality, Style and Recognizability in Chats</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, C. Giorgetta, R. Ferrario, M. Cristani</p>
+          <p class="pub-venue">HBU 2014</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-319-11839-0_3" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Statistical Analysis of Personality and Identity in Chats Using a Keylogging Platform</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, C. Giorgetta, R. Ferrario, W. Riviera, M. Cristani</p>
+          <p class="pub-venue">ACM ICMI 2014</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://dl.acm.org/doi/abs/10.1145/2663204.2663272" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2013 ── -->
+    <h2 class="pub-year-heading">2013</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Trusting Skype: Learning the Way People Chat for Fast User Recognition and Verification</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, M. Cristani, L. Bazzani, H. Q. Minh, V. Murino</p>
+          <p class="pub-venue">ICCV 2013 Workshops</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://openaccess.thecvf.com/content_iccv_workshops_2013/W22/html/Roffo_Trusting_Skype_Learning_2013_ICCV_paper.html" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Reading between the Turns: Statistical Modeling for Identity Recognition and Verification in Chats</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, C. Segalin, A. Vinciarelli, V. Murino, M. Cristani</p>
+          <p class="pub-venue">IEEE AVSS 2013</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/6636623" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">Statistical Analysis of Visual Attentional Patterns for Video Surveillance</h3>
+          <p class="pub-authors"><span class="me">G. Roffo</span>, M. Cristani, F. E. Pollick, C. Segalin, V. Murino</p>
+          <p class="pub-venue">CIARP 2013</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-642-41827-3_65" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ── 2012 ── -->
+    <h2 class="pub-year-heading">2012</h2>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div>
+          <h3 class="pub-title">
+            Conversationally-inspired Stylometric Features for Authorship Attribution in
+            Instant Messaging
+          </h3>
+          <p class="pub-authors">
+            M. Cristani, <span class="me">G. Roffo</span>, C. Segalin, L. Bazzani,
+            A. Vinciarelli, V. Murino
+          </p>
+          <p class="pub-venue">ACM Multimedia 2012</p>
+        </div>
+        <div class="pub-links">
+          <a href="https://dl.acm.org/doi/abs/10.1145/2393347.2396398" target="_blank" rel="noopener noreferrer" class="pub-link">Paper</a>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Giorgio Roffo, PhD</p>
+        <p class="footer-role">Head of AI &amp; Manager &middot; Equixly &middot; Verona, Italy</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://scholar.google.com/citations?user=cD2LFuUAAAAJ" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar
+        </a>
+        <a href="https://github.com/giorgioroffo" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github" aria-hidden="true"></i>GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/giorgio-roffo/" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn
+        </a>
+        <a href="https://huggingface.co/groffo" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">&#129303;</span>Hugging Face
+        </a>
+        <a href="https://orcid.org/0000-0003-4170-914X" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <span>&copy; 2026 Giorgio Roffo. All rights reserved.</span>
+      <span><a href="index.html">Home</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=3"></script>
+</body>
+</html>

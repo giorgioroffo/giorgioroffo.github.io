@@ -1,0 +1,7 @@
+curriculum/*
+.review/
+
+# CVs and résumés must never reach this public repo
+*.pdf
+assets/pdf/*.pdf
+!assets/pdf/README.txt
